@@ -1,4 +1,4 @@
-# Magento Coding Standards MCP Server
+# Magento 2 Coding Standards MCP Server
 
 An MCP (Model Context Protocol) server that provides comprehensive Magento 2 coding standards knowledge, enabling AI assistants to write Magento-compliant code naturally — **vibe coding** for Magento.
 
