@@ -1,0 +1,59 @@
+{
+  "name": "magento-coding-standard-mcp",
+  "version": "1.2.0",
+  "description": "MCP server for Magento 2 coding standards - enables AI-assisted vibe coding with Claude, Cursor, Gemini, VS Code Copilot, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "magento-coding-standard-mcp": "./dist/cli.js"
+  },
+  "type": "module",
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE",
+    "examples/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "magento",
+    "magento2",
+    "mcp",
+    "model-context-protocol",
+    "coding-standards",
+    "php",
+    "claude",
+    "cursor",
+    "gemini",
+    "copilot",
+    "continue-dev",
+    "augment-code",
+    "vibe-coding",
+    "ai-assisted-development"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Midhun-edv/magento-coding-standard-mcp.git"
+  },
+  "homepage": "https://github.com/Midhun-edv/magento-coding-standard-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Midhun-edv/magento-coding-standard-mcp/issues"
+  },
+  "author": "Midhun",
+  "license": "MIT"
+}
